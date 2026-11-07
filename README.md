@@ -514,3 +514,11 @@ MIT. See [`LICENSE`](LICENSE).
 - **GitHub:** https://github.com/Bilal140202/xthread-agent
 - **Issues:** https://github.com/Bilal140202/xthread-agent/issues
 - **Releases:** https://github.com/Bilal140202/xthread-agent/releases
+
+---
+
+## Project status
+
+**Completed project** — verified in the portfolio audit of **7 November 2026** (README, codebase and project state reviewed).
+
+_Last verified: 7 November 2026_
