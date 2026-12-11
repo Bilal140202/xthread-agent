@@ -18,12 +18,25 @@ on:
 jobs:
   test:
     name: Python ${{ matrix.python-version }}
-    runs-on: ubuntu-latest
+    runs-on: ${{ matrix.os }}
     strategy:
       fail-fast: false
       matrix:
-        # 3.9 is the advertised floor (README / PROJECT_CONTEXT).
-        python-version: ["3.9", "3.10", "3.11", "3.12", "3.13"]
+        # 3.9 is the advertised floor (README / PROJECT_CONTEXT). It runs on
+        # ubuntu-22.04 because ubuntu-latest (26.04) no longer offers a
+        # prebuilt 3.9 for actions/setup-python, which failed the leg before
+        # a single test ran.
+        include:
+          - python-version: "3.9"
+            os: ubuntu-22.04
+          - python-version: "3.10"
+            os: ubuntu-latest
+          - python-version: "3.11"
+            os: ubuntu-latest
+          - python-version: "3.12"
+            os: ubuntu-latest
+          - python-version: "3.13"
+            os: ubuntu-latest
 
     steps:
       - uses: actions/checkout@v4

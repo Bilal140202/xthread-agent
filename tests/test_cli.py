@@ -17,9 +17,13 @@ def run(*args):
 
 class TestCLI(unittest.TestCase):
     def test_version(self):
+        # Compare against the source of truth, not a literal: the version is
+        # bumped in xthread-agent.py and the package copy is kept identical.
+        from xthread_agent import __version__
+
         r = run("--version")
         self.assertEqual(r.returncode, 0)
-        self.assertEqual(r.stdout.strip(), "3.2.0")
+        self.assertEqual(r.stdout.strip(), __version__)
         self.assertEqual(r.stderr, "")
 
     def test_missing_argument_is_usage_error(self):

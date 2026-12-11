@@ -1,5 +1,16 @@
 # Release Notes
 
+## v3.2.1 — 2026-12-11
+
+No behaviour change. Two maintenance fixes.
+
+- **CI: the Python 3.9 leg runs again.** `ubuntu-latest` moved to 26.04, which has no
+  prebuilt 3.9 for `actions/setup-python`, so that leg died in setup before any test ran and
+  the whole workflow showed red. It is now pinned to `ubuntu-22.04`; 3.10 to 3.13 stay on
+  `ubuntu-latest`. The advertised floor is unchanged: Python 3.9 is still supported.
+- **README:** removed the "Project status / verified in the portfolio audit of 7 November
+  2026" note. It described an internal review, not the project.
+
 ## v3.2.0 — 2026-09-26
 
 The resilience release: discovery becomes dual-homed, t.co shortlinks are

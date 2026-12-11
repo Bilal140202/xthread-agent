@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "xthread-agent"
-version = "3.2.0"
+version = "3.2.1"
 description = "Agentic X/Twitter thread content & media harvester for AI agents — no login, no API keys, no browser. MCP wrapper included."
 readme = "README.md"
 requires-python = ">=3.9"
